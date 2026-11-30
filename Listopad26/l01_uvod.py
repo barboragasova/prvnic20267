@@ -19,3 +19,7 @@ print(type(nic))
 
 "========="
 
+obyvatele cr = 10_900_000
+binarni = 0b1010
+osmickove = 0o17
+sestnackove = 0xFF
