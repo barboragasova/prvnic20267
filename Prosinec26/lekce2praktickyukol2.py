@@ -1,0 +1,17 @@
+cislo_1 = float(input("Zadejte první číslo: "))
+cislo_2 = float(input("Zadejte druhé číslo: "))
+operace = input("Zadejte operaci (+, -, *, /): ").strip()
+
+match operace:
+    case "+" | "plus":
+        print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+    case "-" | "minus":
+        print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+    case "*" | "krat":
+        print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+    case "/" | "deleno":
+        if cislo_2 == 0:
+            print("\n Chyba: Dělení nulou není povoleno")
+        else:
+            print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+        

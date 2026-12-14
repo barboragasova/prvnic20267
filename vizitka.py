@@ -12,7 +12,7 @@ pocet_pismen = len(jmeno) + len(prijmeni)
 #vykreslení Vizitky
 cara = "=" * 40
 print("\n" + cara)
-print(f"{'SKOLNI VIZITKA': ^40}") # ^ = ALTgr + 94
+print(f"{'SKOLNI VIZITKA': ^40}") # "^" = ALTgr + 94
 print(cara)
 print(f"{'Jméno a příjmení:':<20}{cele_jmeno_velke}")
 print(f"{'Třída:':<20}{trida}")
