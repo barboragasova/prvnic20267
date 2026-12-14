@@ -6,12 +6,12 @@ match operace:
     case "+" | "plus":
         print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
     case "-" | "minus":
-        print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+        print("\n Váš výsledek: {cislo_1} - {cislo_2} = {cislo_1} - {cislo_2}")
     case "*" | "krat":
-        print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+        print("\n Váš výsledek: {cislo_1} * {cislo_2} = {cislo_1} * {cislo_2}")
     case "/" | "deleno":
         if cislo_2 == 0:
             print("\n Chyba: Dělení nulou není povoleno")
         else:
-            print("\n Váš výsledek: {cislo_1} + {cislo_2} = {cislo_1} + {cislo_2}")
+            print("\n Váš výsledek: {cislo_1} / {cislo_2} = {cislo_1} / {cislo_2}")
         
